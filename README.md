@@ -7,5 +7,5 @@
 🧠 Exploring Artificial Intelligence, Machine Learning, and smart algorithms.
 <br>
 💻 Implementing simple AI programs and real-world experiments. 
-<br>
+
 <br> 📚 Improving coding, problem-solving, and analytical skills. 
